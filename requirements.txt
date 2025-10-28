@@ -1,0 +1,11 @@
+albumentations
+einops
+numpy
+pytorch_wavelets
+scikit_learn
+scipy
+scikit-image
+timm
+torch
+torchvision
+tqdm
